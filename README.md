@@ -4,12 +4,13 @@
 
 ## 下载完整包
 
-完整压缩包在 [Releases](../../releases/latest)：
+完整包在 [Releases](../../releases/latest)。由于 GitHub 网页单文件上传限制 25MB，438.4MB 整包拆成 **22 个分卷**（每个约 20MB）：
 
-- `MO_Knowledge_Base_and_Tools_20261229.zip`：438.4 MB，解压约 767.6 MB，9004 个有效文件
-- `MO_Knowledge_Base_and_Tools_20261229.zip.sha256`：SHA-256 校验值
+- `MO_Knowledge_Base_and_Tools_20261229_part01.zip` … `MO_Knowledge_Base_and_Tools_20261229_part22.zip`：全部下载到同一文件夹后，按 [下载与合并说明.md](下载与合并说明.md) 合并；合并后 438.4 MB，解压约 767.6 MB，9004 个有效文件
+- 分卷扩展名虽然都是 `.zip`，但它们不是独立压缩包，必须合并后再解压
+- `parts_manifest.txt`：分卷 SHA-256 清单
 
-压缩包 SHA-256：
+合并后的完整 zip SHA-256：
 
 ```text
 25d6b33bf143cf4c9360e598be476fea80fc47cbcdb38b502ba14c7acf06d711  MO_Knowledge_Base_and_Tools_20261229.zip
